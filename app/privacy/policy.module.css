@@ -1,0 +1,121 @@
+/* ── Reset ── */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0a0a; color: #e8e8e8; }
+a { color: #f97316; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrapper { min-height: 100vh; background: #0a0a0a; }
+
+/* ── Nav ── */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 40px;
+  height: 60px;
+  border-bottom: 1px solid #1e1e1e;
+  background: rgba(10, 10, 10, 0.92);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+}
+.back {
+  color: #f97316;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-right: auto;
+  white-space: nowrap;
+}
+.back:hover { text-decoration: underline; }
+.navRight { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.navLink {
+  color: #aaa;
+  font-size: 0.875rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+.navLink:hover { color: #f97316; border-color: #2a2a2a; text-decoration: none; }
+.navLinkActive {
+  color: #f97316;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #f97316;
+}
+
+/* ── Main ── */
+.main { max-width: 760px; margin: 0 auto; padding: 60px 24px 80px; }
+
+/* ── Header ── */
+.header { margin-bottom: 48px; }
+.tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #f97316;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  padding: 4px 14px;
+  border-radius: 100px;
+  margin-bottom: 20px;
+}
+.header h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+.meta { color: #666; font-size: 0.9rem; margin-bottom: 28px; }
+.headerActions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 24px; }
+.btn {
+  border: 1px solid #2a2a2a;
+  color: #aaa;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  background: #111;
+}
+.btn:hover { border-color: #f97316; color: #f97316; text-decoration: none; }
+.btnActive {
+  border: 1px solid #f97316;
+  color: #f97316;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background: rgba(249, 115, 22, 0.08);
+}
+
+/* ── Content ── */
+.content section { margin-bottom: 48px; }
+.content h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #1e1e1e;
+}
+.content h3 { font-size: 1rem; font-weight: 600; color: #ccc; margin: 20px 0 10px; }
+.content p { color: #aaa; line-height: 1.8; margin-bottom: 14px; font-size: 0.95rem; }
+.content ul { padding-left: 20px; margin-bottom: 14px; }
+.content li { color: #aaa; line-height: 1.8; margin-bottom: 6px; font-size: 0.95rem; }
+.content strong { color: #e8e8e8; }
+.content a { color: #f97316; }
+.content a:hover { text-decoration: underline; }
+
+/* ── Mobile ── */
+@media (max-width: 640px) {
+  .nav { padding: 0 16px; gap: 8px; }
+  .navRight { gap: 6px; }
+  .main { padding: 40px 16px 60px; }
+}
