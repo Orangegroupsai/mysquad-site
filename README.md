@@ -1,6 +1,6 @@
 # MySquad Brand Site
 
-Home page + Privacy Policy + Terms of Service for `orangegroupsai.online`.
+Home page + Privacy Policy + Terms of Service for MySquad Google verification.
 
 ## Project Structure
 
@@ -87,31 +87,31 @@ Replace `YOUR_GITHUB_USERNAME` with your actual GitHub username.
 5. Click "Deploy"
 6. Wait ~60 seconds. Your site goes live on a `.vercel.app` URL.
 
-### Step 8: Connect your custom domain
-1. In your Vercel project dashboard → Settings → Domains
-2. Click "Add Domain" → type `orangegroupsai.online` → Add
-3. Also add `www.orangegroupsai.online`
-4. Vercel shows the exact DNS records to add:
+### Step 8: Connect a verification subdomain
+Since `orangegroupsai.online` already points to your n8n app, use a dedicated subdomain for this site.
 
-| Type  | Name | Value                |
-|-------|------|----------------------|
-| A     | @    | 76.76.21.21          |
-| CNAME | www  | cname.vercel-dns.com |
+1. In your Vercel project dashboard → Settings → Domains
+2. Click "Add Domain" → type `verify.orangegroupsai.online` → Add
+3. Vercel shows the DNS record to add:
+
+| Type  | Name   | Value                |
+|-------|--------|----------------------|
+| CNAME | verify | cname.vercel-dns.com |
 
 ### Step 9: Update your DNS records
 Log into wherever you bought `orangegroupsai.online` (Namecheap, GoDaddy, etc.):
 - Find "DNS Settings" or "Manage DNS"
-- Add the A record and CNAME record exactly as shown above
+- Add the `verify` CNAME record exactly as shown above
 - Save changes
 - DNS propagation takes 5–30 minutes
 
 ### Step 10: Enter URLs in Google Cloud Console
-Once live at `https://orangegroupsai.online`, go to:
+Once live at `https://verify.orangegroupsai.online`, go to:
 **Google Cloud Console → APIs & Services → OAuth consent screen → Edit App**
 
 | Field                  | Value                                      |
 |------------------------|--------------------------------------------|
-| Application home page  | `https://orangegroupsai.online`            |
-| Privacy policy URL     | `https://orangegroupsai.online/privacy`    |
-| Terms of service URL   | `https://orangegroupsai.online/terms`      |
+| Application home page  | `https://verify.orangegroupsai.online`     |
+| Privacy policy URL     | `https://verify.orangegroupsai.online/privacy` |
+| Terms of service URL   | `https://verify.orangegroupsai.online/terms`   |
 | Authorized domain      | `orangegroupsai.online`                    |
